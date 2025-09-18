@@ -1,0 +1,11 @@
+{
+  "version": 2,
+  "dgSpecHash": "y9fR6ra/3PM=",
+  "success": true,
+  "projectFilePath": "C:\\Users\\NEVERMIND\\source\\repos\\API_Whether\\API_Whether\\API_Whether.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\NEVERMIND\\.nuget\\packages\\microsoft.aspnetcore.openapi\\9.0.8\\microsoft.aspnetcore.openapi.9.0.8.nupkg.sha512",
+    "C:\\Users\\NEVERMIND\\.nuget\\packages\\microsoft.openapi\\1.6.17\\microsoft.openapi.1.6.17.nupkg.sha512"
+  ],
+  "logs": []
+}

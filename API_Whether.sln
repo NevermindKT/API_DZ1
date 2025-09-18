@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36414.22 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "API_Whether", "API_Whether\API_Whether.csproj", "{BA90D7F7-9257-4135-A87C-81346D3589DA}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{BA90D7F7-9257-4135-A87C-81346D3589DA}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{BA90D7F7-9257-4135-A87C-81346D3589DA}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{BA90D7F7-9257-4135-A87C-81346D3589DA}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{BA90D7F7-9257-4135-A87C-81346D3589DA}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {39FAF1B3-B4FD-4267-B0CA-BCF1EAFCACDA}
+	EndGlobalSection
+EndGlobal
